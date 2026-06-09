@@ -53,6 +53,7 @@ dax-vs-sp500/
 ├── valuation_summary.csv       # index-level metrics output
 ├── sector_decomposition.csv    # per-sector Brinson attribution output
 └── README.md
+└── sp500 vs dax.png
 ```
 
 ---
@@ -100,4 +101,4 @@ matplotlib>=3.7
 
 ---
 
-*Built by Utku — part of a weekly quant finance LinkedIn series.*
+*Built by Ziya Utku Karadeniz — part of a weekly quant finance LinkedIn series.*
